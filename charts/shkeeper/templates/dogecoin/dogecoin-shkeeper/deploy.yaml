@@ -47,6 +47,10 @@ spec:
                 secretKeyRef:
                   name: shkeeper-btc-key
                   key: password
+            {{- range $name, $value := .Values.doge.extraEnv }}
+            - name: {{ $name | quote }}
+              value: {{ $value | quote }}
+            {{- end }}
       containers:
         - name: app
           image: {{ .Values.unified_btc_image }}

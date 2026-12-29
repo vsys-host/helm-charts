@@ -3,6 +3,16 @@ entries:
   shkeeper:
   - apiVersion: v2
     appVersion: 1.19.0
+    created: "2026-12-29T12:33:20.212514541Z"
+    description: A self-hosted and open-source cryptocurrency payment processor
+    digest: 4745c0e2003c99d2b168ee6da675e64129635a942cda4838556e810da729cad9
+    name: shkeeper
+    type: application
+    urls:
+    - https://github.com/vsys-host/helm-charts/releases/download/shkeeper-1.8.38/shkeeper-1.8.38.tgz
+    version: 1.8.38
+  - apiVersion: v2
+    appVersion: 1.19.0
     created: "2026-12-21T13:50:49.228264883Z"
     description: A self-hosted and open-source cryptocurrency payment processor
     digest: db593c456b81e4ab1b37cb60d787f237039f5c0641b5ebc25284113bc70031f2
